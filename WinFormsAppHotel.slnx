@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HotelData/HotelData.csproj" Id="65a8a4e7-96dc-4c88-810c-94e13ea8bfcf" />
+  <Project Path="WinFormsAppHotel/WinFormsAppHotel.csproj" />
+</Solution>
