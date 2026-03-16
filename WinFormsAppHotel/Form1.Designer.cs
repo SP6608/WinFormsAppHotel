@@ -30,6 +30,7 @@
         {
             dataGridViewRooms = new DataGridView();
             dataGridViewReservations = new DataGridView();
+            btnAddReservation = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridViewRooms).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewReservations).BeginInit();
             SuspendLayout();
@@ -50,11 +51,23 @@
             dataGridViewReservations.Size = new Size(644, 172);
             dataGridViewReservations.TabIndex = 1;
             // 
+            // btnAddReservation
+            // 
+            btnAddReservation.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            btnAddReservation.Location = new Point(30, 520);
+            btnAddReservation.Name = "btnAddReservation";
+            btnAddReservation.Size = new Size(150, 59);
+            btnAddReservation.TabIndex = 2;
+            btnAddReservation.Text = "Добави резервация!";
+            btnAddReservation.UseVisualStyleBackColor = true;
+            btnAddReservation.Click += btnAddReservation_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(723, 627);
+            Controls.Add(btnAddReservation);
             Controls.Add(dataGridViewReservations);
             Controls.Add(dataGridViewRooms);
             Name = "Form1";
@@ -69,5 +82,6 @@
 
         private DataGridView dataGridViewRooms;
         private DataGridView dataGridViewReservations;
+        private Button btnAddReservation;
     }
 }
